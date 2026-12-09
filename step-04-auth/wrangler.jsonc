@@ -1,0 +1,34 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "learn-mcp-step-04",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-08",
+  "observability": {
+    "enabled": true
+  },
+  "alias": {
+    "zod/v4": "zod",
+    "zod/v4/core": "zod/v4/classic/schemas.js",
+    "zod/v4/locales": "zod/v4/classic/locales/index.js"
+  },
+  // The public URL clients connect to. Better Auth uses it as the OAuth
+  // issuer, so the discovery metadata and the tokens it signs name this host.
+  // It is a plain variable (not a secret) and overrides nothing locally:
+  // .dev.vars wins under `wrangler dev`.
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-04.stockroomsamra.workers.dev"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "641018b15021428c90735f76afc21140"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "AUTH_DB",
+      "database_name": "learn-mcp-step-04-auth",
+      "database_id": "30b74843-4de8-4f83-ac9b-05a01e191af2"
+    }
+  ]
+}

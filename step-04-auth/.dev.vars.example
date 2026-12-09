@@ -1,0 +1,6 @@
+BETTER_AUTH_SECRET="generate-with-openssl-rand-base64-32"
+# Example: openssl rand -base64 32
+
+# Local development base URL (used by Better Auth for redirect URIs, metadata, etc.)
+# For local dev with wrangler dev, this is typically:
+BETTER_AUTH_URL="http://localhost:8787"
