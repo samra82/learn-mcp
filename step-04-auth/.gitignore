@@ -1,8 +1,9 @@
 # Dependencies
 node_modules/
 
-# Wrangler
+# Cloudflare
 .wrangler/
+.cloudflare/
 dist/
 
 # Local environment variables (never commit)

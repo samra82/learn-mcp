@@ -49,12 +49,12 @@ function buildAuth(env: AuthEnv) {
     baseURL,
 
     // Signs session cookies, JWTs and the sealed request state used by
-    // confirmations. Never hard-code it: `wrangler secret put` in production,
-    // `.dev.vars` locally.
+    // confirmations. Never hard-code it: `cf workers secrets update` in
+    // production, `.dev.vars` locally.
     secret: env.BETTER_AUTH_SECRET,
 
     // Origins allowed to start a sign-in or send a session cookie. `baseURL`
-    // covers the deployed Worker and, locally, the wrangler dev URL; the
+    // covers the deployed Worker and, locally, the cf dev URL; the
     // localhost entries keep a developer's browser working when the base URL
     // was set to the deployed origin for a test.
     trustedOrigins: trustedAuthOrigins(baseURL),

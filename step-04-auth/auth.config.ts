@@ -5,7 +5,7 @@
  * binding, which exists only inside Workers, so the CLI cannot load it. This
  * file mirrors the same plugins and roles on a plain SQLite database, which the
  * CLI can introspect to emit migrations. The generated SQL targets SQLite, and
- * D1 *is* SQLite, so the files apply unchanged with Wrangler.
+ * D1 *is* SQLite, so the files apply unchanged with `cf d1 migrations apply`.
  *
  * `npx auth generate` loads this file (see package.json's `auth:generate`).
  * Keep the plugin list in step with `src/auth.ts`.

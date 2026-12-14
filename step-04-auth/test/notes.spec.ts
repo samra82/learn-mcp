@@ -25,7 +25,7 @@ const TEST_AUTH: McpIdentity = {
 };
 
 // Each test run gets an empty D1 database, so build the auth schema first with
-// the same migration code `npx auth generate` and Wrangler use.
+// the same migration code `npx auth generate` and `cf d1 migrations apply` use.
 beforeAll(async () => {
   const auth = await getAuth(env as Parameters<typeof getAuth>[0]);
   const { runMigrations } = await getMigrations(auth.options);
