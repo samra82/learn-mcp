@@ -1,0 +1,13 @@
+BETTER_AUTH_SECRET="generate-with-openssl-rand-base64-32"
+# Example: openssl rand -base64 32
+
+# Local development base URL (used by Better Auth for redirect URIs, metadata, etc.)
+# For local dev with cf dev, this is typically:
+BETTER_AUTH_URL="http://localhost:8787"
+
+# Neon Postgres connection string for the business database.
+# Local runs use this step's dev branch; the deployed Worker gets its own copy
+# as a secret (run in your own terminal, then paste the value at the prompt):
+#   npx cf workers secrets update DATABASE_URL
+# It contains the database password: never commit it.
+DATABASE_URL="postgresql://user:password@ep-your-dev-branch.region.aws.neon.tech/neondb?sslmode=require"
