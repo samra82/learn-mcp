@@ -1,0 +1,12 @@
+BETTER_AUTH_SECRET="generate-with-openssl-rand-base64-32"
+# Example: openssl rand -base64 32
+
+# Local development base URL (used by Better Auth for redirect URIs, metadata, etc.)
+# For local dev with cf dev, this is typically:
+BETTER_AUTH_URL="http://localhost:8787"
+
+# Neon Postgres owner connection string for the `step-06-dev` branch.
+# Used only by `npm run db:migrate` and `npm run db:seed`, never by the Worker.
+# The deployed Worker gets its database connection from the HYPERDRIVE binding.
+# It contains the database password: never commit it.
+DATABASE_URL="postgresql://neondb_owner:password@ep-your-dev-branch.region.aws.neon.tech/neondb?sslmode=require"
