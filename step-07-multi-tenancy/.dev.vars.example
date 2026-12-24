@@ -1,0 +1,16 @@
+BETTER_AUTH_SECRET="generate-with-openssl-rand-base64-32"
+# Example: openssl rand -base64 32
+
+# Local development base URL (used by Better Auth for redirect URIs, metadata, etc.)
+# For local dev with cf dev, this is typically:
+BETTER_AUTH_URL="http://localhost:8787"
+
+# Neon Postgres owner connection strings for the shared database and the
+# enterprise tier's dedicated database (`stockroom_enterprise`) in the
+# `step-07` branch. Used only by the database scripts (`db:migrate`,
+# `db:migrate:all`, `db:seed`, `db:create:enterprise`), never by the Worker.
+# The deployed Worker gets its connections from the HYPERDRIVE and
+# HYPERDRIVE_ENTERPRISE bindings. They contain the database password: never
+# commit them.
+DATABASE_URL="postgresql://neondb_owner:password@ep-your-step-07-branch.region.aws.neon.tech/neondb?sslmode=require"
+DATABASE_URL_ENTERPRISE="postgresql://neondb_owner:password@ep-your-step-07-branch.region.aws.neon.tech/stockroom_enterprise?sslmode=require"

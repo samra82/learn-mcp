@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Cloudflare
+.wrangler/
+.cloudflare/
+dist/
+
+# Local environment variables (never commit)
+.dev.vars
+hyperdrive.json
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
