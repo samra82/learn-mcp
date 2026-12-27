@@ -19,7 +19,8 @@ export const RETRIEVAL_TOP_K = 3;
  * With bge-m3 on Workers AI, answerable questions score 0.751-0.864 and
  * off-topic questions score 0.462-0.475; 0.5 sits between them with margin.
  * With the deterministic test embedder (CI), answerable questions score
- * >=0.617 and off-topic questions score <=0.143, so 0.5 passes there too.
+ * 0.535-0.833 and off-topic questions score at most 0.158, so 0.5 passes
+ * there too.
  */
 export const SIMILARITY_THRESHOLD = 0.5;
 

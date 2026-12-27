@@ -51,7 +51,7 @@ Recorded from `npm run eval:retrieval` against the real `bge-m3` embeddings:
 - **Correct abstentions:** 2 of 2 off-topic questions (100%)
 - **Threshold chosen:** `0.5` cosine similarity
 - **Similarity scores on real model:** answerable 0.751–0.864; off-topic 0.462–0.475
-- **Deterministic test embedder (CI):** answerable at least 0.617; off-topic at most 0.143
+- **Deterministic test embedder (CI):** answerable 0.535–0.833; off-topic at most 0.158
 - **Product-code evaluation:** hybrid 3/3 vs semantic-only 0/3
 
 ## Tenant isolation

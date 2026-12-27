@@ -32,19 +32,34 @@ const STOP_WORDS = new Set([
   "with", "would", "you", "your", "yours",
 ]);
 
-/** A light, deterministic plural stem so "discounts" and "discount" match. */
+/**
+ * A light, deterministic word stem so "discounts"/"discount" and
+ * "reported"/"report" match. It only has to be good enough for tests and CI,
+ * which embed both sides with the same function.
+ */
 function normalizeToken(token: string): string {
-  if (token.length > 4 && token.endsWith("ies")) return `${token.slice(0, -3)}y`;
-  if (
-    token.length > 3 &&
-    token.endsWith("s") &&
-    !token.endsWith("ss") &&
-    !token.endsWith("us") &&
-    !token.endsWith("is")
-  ) {
-    return token.slice(0, -1);
+  let stem = token;
+  if (stem.length > 4 && stem.endsWith("ies")) {
+    return `${stem.slice(0, -3)}y`;
   }
-  return token;
+  if (
+    stem.length > 3 &&
+    stem.endsWith("s") &&
+    !stem.endsWith("ss") &&
+    !stem.endsWith("us") &&
+    !stem.endsWith("is")
+  ) {
+    stem = stem.slice(0, -1);
+  }
+  if (stem.length > 4 && stem.endsWith("ed")) {
+    stem = stem.slice(0, -2);
+  } else if (stem.length > 5 && stem.endsWith("ing")) {
+    stem = stem.slice(0, -3);
+  }
+  if (stem.length > 3 && stem.endsWith("e")) {
+    stem = stem.slice(0, -1);
+  }
+  return stem;
 }
 
 function tokenize(text: string): string[] {
