@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Cloudflare
+.wrangler/
+.cloudflare/
+dist/
+
+# Generated widget HTML strings (built by `npm run build:widgets`)
+src/widgets.generated.ts
+
+# Local environment variables (never commit)
+.dev.vars
+hyperdrive.json
+hyperdrive-enterprise.json
+.env
+secrets.txt 
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# OS
+.DS_Store
+Thumbs.db

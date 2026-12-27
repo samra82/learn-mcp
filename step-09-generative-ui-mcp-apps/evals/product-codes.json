@@ -1,0 +1,66 @@
+{
+  "description": "Three product-code questions for the hybrid-search trial in step 8. Products mirror the demo-stockroom sample descriptions loaded by migration 009 and npm run embed. Run with npm run eval:product-codes: compare semantic-only top-one hits with hybrid top-one hits.",
+  "products": [
+    {
+      "productId": "P-01",
+      "description": "A flaky almond croissant baked fresh for cafes and breakfast counters."
+    },
+    {
+      "productId": "P-02",
+      "description": "A smooth cold brew coffee concentrate in a one-litre bottle, served chilled over ice."
+    },
+    {
+      "productId": "P-03",
+      "description": "A case of five hundred compostable takeaway cup lids sized for twelve-ounce drinks."
+    },
+    {
+      "productId": "P-04",
+      "description": "A one-kilogram bag of dark-roasted espresso coffee beans for espresso machines."
+    },
+    {
+      "productId": "P-05",
+      "description": "A pack of two hundred fifty brown kraft paper carry bags for takeaway orders."
+    },
+    {
+      "productId": "P-06",
+      "description": "A one-litre carton of barista oat milk for coffee and tea drinks."
+    },
+    {
+      "productId": "P-07",
+      "description": "A five-hundred-gram jar of organic wildflower honey for sweetening drinks and baking."
+    },
+    {
+      "productId": "P-08",
+      "description": "A case of five hundred disposable twelve-ounce paper cups for hot takeaway drinks."
+    },
+    {
+      "productId": "P-09",
+      "description": "A one-kilogram bag of unrefined raw cane sugar for baking and hot drinks."
+    },
+    {
+      "productId": "P-10",
+      "description": "A crusty artisan sourdough loaf baked slowly with a tangy starter."
+    },
+    {
+      "productId": "P-11",
+      "description": "A one-kilogram bag of whole bean house blend coffee roasted for wholesale cafes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "code-p04",
+      "question": "Do you stock P-04?",
+      "expectedProductId": "P-04"
+    },
+    {
+      "id": "code-p07",
+      "question": "What is product P-07?",
+      "expectedProductId": "P-07"
+    },
+    {
+      "id": "code-p11",
+      "question": "Can I order P-11?",
+      "expectedProductId": "P-11"
+    }
+  ]
+}

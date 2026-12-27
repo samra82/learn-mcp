@@ -1,0 +1,80 @@
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--widget-line);
+  border-radius: var(--widget-radius);
+  background: var(--widget-input-bg);
+}
+
+.orders-table {
+  width: 100%;
+  min-width: 460px;
+  border-collapse: collapse;
+  font-size: var(--font-text-sm-size, 14px);
+}
+
+.orders-table thead th {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--widget-line);
+  background: var(--widget-surface);
+  color: var(--widget-muted);
+  font-size: var(--font-text-xs-size, 12px);
+  font-weight: var(--font-weight-medium, 500);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.orders-table tbody th,
+.orders-table tbody td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--widget-line);
+  vertical-align: top;
+  text-align: left;
+}
+
+.orders-table tbody tr:last-child th,
+.orders-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.orders-table tbody tr:hover {
+  background: var(--widget-surface);
+}
+
+.orders-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.orders-table thead .num {
+  text-align: right;
+}
+
+.orders-table .order-id {
+  font-family: var(--widget-mono);
+  font-weight: var(--font-weight-medium, 500);
+  font-size: var(--font-text-xs-size, 12px);
+  white-space: nowrap;
+}
+
+.orders-table .nowrap {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.customer-name {
+  display: block;
+  font-weight: var(--font-weight-medium, 500);
+}
+
+.customer-id {
+  display: block;
+  margin-top: 1px;
+  color: var(--widget-muted);
+  font-family: var(--widget-mono);
+  font-size: var(--font-text-xs-size, 12px);
+}
+
+.orders-table .total {
+  font-weight: var(--font-weight-medium, 500);
+}
