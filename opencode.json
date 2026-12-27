@@ -1,0 +1,11 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "mcp": {
+    "servers": {
+      "neon": {
+        "type": "remote",
+        "url": "https://mcp.neon.tech/mcp"
+      }
+    }
+  }
+}
