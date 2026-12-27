@@ -1,0 +1,107 @@
+{
+  "description": "Fixed retrieval question set for step 8. Each company has five questions its policy documents answer, with the expected document and 1-based line, and one off-topic question that must abstain. Run with npm run eval:retrieval.",
+  "questions": [
+    {
+      "id": "stockroom-new-retail-discount",
+      "orgId": "demo-stockroom",
+      "question": "How big a discount can I offer a new retail customer?",
+      "expected": {
+        "documentId": "discounts.md",
+        "line": 3
+      }
+    },
+    {
+      "id": "stockroom-manager-discount",
+      "orgId": "demo-stockroom",
+      "question": "Can I give a manager-approved discount on an order over 500 dollars?",
+      "expected": {
+        "documentId": "discounts.md",
+        "line": 4
+      }
+    },
+    {
+      "id": "stockroom-unpaid-invoice",
+      "orgId": "demo-stockroom",
+      "question": "What happens to an invoice that is still unpaid 45 days later?",
+      "expected": {
+        "documentId": "credit-terms.md",
+        "line": 5
+      }
+    },
+    {
+      "id": "stockroom-damaged-goods",
+      "orgId": "demo-stockroom",
+      "question": "I received damaged goods; how soon must I report it, and do I need a photo?",
+      "expected": {
+        "documentId": "returns.md",
+        "line": 5
+      }
+    },
+    {
+      "id": "stockroom-refund-method",
+      "orgId": "demo-stockroom",
+      "question": "How quickly are refunds issued, and to which payment method?",
+      "expected": {
+        "documentId": "returns.md",
+        "line": 6
+      }
+    },
+    {
+      "id": "stockroom-off-topic-parental-leave",
+      "orgId": "demo-stockroom",
+      "question": "How many weeks of paid parental leave do employees get?",
+      "expected": "abstain"
+    },
+    {
+      "id": "harbor-new-retail-discount",
+      "orgId": "demo-harbor",
+      "question": "What standard discount can a new retail customer receive?",
+      "expected": {
+        "documentId": "discounts.md",
+        "line": 3
+      }
+    },
+    {
+      "id": "harbor-manager-discount",
+      "orgId": "demo-harbor",
+      "question": "Is a manager allowed to approve 10% off an order over 500 dollars?",
+      "expected": {
+        "documentId": "discounts.md",
+        "line": 4
+      }
+    },
+    {
+      "id": "harbor-unpaid-invoice",
+      "orgId": "demo-harbor",
+      "question": "What happens to an unpaid invoice after 30 days?",
+      "expected": {
+        "documentId": "credit-terms.md",
+        "line": 5
+      }
+    },
+    {
+      "id": "harbor-damaged-goods",
+      "orgId": "demo-harbor",
+      "question": "How quickly must damaged goods be reported, and is a photo required?",
+      "expected": {
+        "documentId": "returns.md",
+        "line": 5
+      }
+    },
+    {
+      "id": "harbor-unopened-returns",
+      "orgId": "demo-harbor",
+      "question": "How many days do I have to return unopened items?",
+      "expected": {
+        "documentId": "returns.md",
+        "line": 3
+      }
+    },
+    {
+      "id": "harbor-off-topic-charity-match",
+      "orgId": "demo-harbor",
+      "question": "Does the company match employee charitable donations?",
+      "expected": "abstain"
+    }
+  ]
+}
