@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Cloudflare
+.wrangler/
+.cloudflare/
+dist/
+
+# Generated widget HTML strings (built by `npm run build:widgets`)
+src/widgets.generated.ts
+
+# Generated shared skill file strings (built by `npm run build:skills`)
+src/skills.generated.ts
+
+# Local environment variables (never commit)
+.dev.vars
+hyperdrive.json
+hyperdrive-enterprise.json
+.env
+secrets.txt
+
+# Dry-run / deploy build output (cf deploy --dry-run)
+.cloudflare/output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# OS
+.DS_Store
+Thumbs.db
